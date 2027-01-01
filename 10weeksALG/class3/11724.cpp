@@ -9,7 +9,6 @@ int visited[1004];
 int dfs(int x){
     int ret = 1; 
     visited[x] = 1;
-    
     for(int nx : adj[x]){
         if(visited[nx]) continue; 
         ret += dfs(nx); 
